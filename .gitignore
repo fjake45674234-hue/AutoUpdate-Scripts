@@ -1,0 +1,5 @@
+# Logs and local state written by the updater
+*.log
+logs/
+.DS_Store
+Thumbs.db
